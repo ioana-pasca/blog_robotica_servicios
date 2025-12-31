@@ -1,2 +1,3 @@
-# blog_robotica_servicios
-Blog de Robótica de Servicios de Ioana Carmen Pasca
+Blog Robotica Servicios
+
+[wiki](https://github.com/ioana-pasca/blog_robotica_servicios/wiki)
